@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Landing Page</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f5f5f5;
+}
+
+/* ================= NAVBAR ================= */
+
+header{
+    background:#0d6efd;
+    color:white;
+    padding:15px 8%;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+}
+
+nav ul li{
+    margin:0 15px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    transition:.3s;
+}
+
+nav ul li a:hover{
+    color:yellow;
+}
+
+.login-btn{
+    background:white;
+    color:#0d6efd;
+    padding:10px 20px;
+    text-decoration:none;
+    border-radius:30px;
+    transition:.3s;
+    font-weight:bold;
+}
+
+.login-btn:hover{
+    background:yellow;
+    color:black;
+}
+
+/* ================= HERO ================= */
+
+.hero{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:70px 8%;
+    background:white;
+    gap:40px;
+}
+
+.hero-text{
+    flex:1;
+}
+
+.hero-text h1{
+    font-size:45px;
+    margin-bottom:20px;
+}
+
+.hero-text p{
+    margin-bottom:25px;
+    color:#555;
+    line-height:28px;
+}
+
+.hero-text button{
+    padding:15px 35px;
+    background:#0d6efd;
+    color:white;
+    border:none;
+    border-radius:30px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.hero-text button:hover{
+    background:#084298;
+}
+
+.hero-image{
+    flex:1;
+    text-align:center;
+}
+
+.hero-image img{
+    width:100%;
+    max-width:450px;
+}
+
+/* ================= LOGIN ================= */
+
+.login-section{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:70px 20px;
+}
+
+.login-box{
+    width:350px;
+    background:white;
+    padding:35px;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,.2);
+    text-align:center;
+}
+
+.logo-box{
+    width:90px;
+    height:90px;
+    background:#ddd;
+    border-radius:50%;
+    margin:auto;
+    margin-bottom:20px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-weight:bold;
+}
+
+.login-box input{
+    width:100%;
+    padding:14px;
+    margin:10px 0;
+    border-radius:8px;
+    border:1px solid #ccc;
+}
+
+.login-box button{
+    width:100%;
+    padding:14px;
+    border:none;
+    background:#0d6efd;
+    color:white;
+    border-radius:8px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.login-box button:hover{
+    background:#084298;
+}
+
+.login-box a{
+    display:block;
+    margin-top:15px;
+    color:#0d6efd;
+    text-decoration:none;
+}
+
+/* ================= ABOUT ================= */
+
+.about{
+    padding:70px 8%;
+    background:#eef5ff;
+    text-align:center;
+}
+
+.about h2{
+    margin-bottom:20px;
+}
+
+.about p{
+    max-width:800px;
+    margin:auto;
+    line-height:28px;
+}
+
+/* ================= SERVICES ================= */
+
+.services{
+    padding:70px 8%;
+}
+
+.services h2{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.cards{
+    display:flex;
+    gap:25px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.card{
+    background:white;
+    width:300px;
+    padding:30px;
+    text-align:center;
+    border-radius:10px;
+    box-shadow:0 5px 10px rgba(0,0,0,.15);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card h3{
+    margin-bottom:15px;
+}
+
+.card p{
+    color:#666;
+}
+
+/* ================= FOOTER ================= */
+
+footer{
+    background:#0d6efd;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:768px){
+
+nav{
+    flex-direction:column;
+}
+
+nav ul{
+    flex-direction:column;
+    text-align:center;
+    margin:20px 0;
+}
+
+nav ul li{
+    margin:10px 0;
+}
+
+.hero{
+    flex-direction:column;
+    text-align:center;
+}
+
+.hero-text h1{
+    font-size:34px;
+}
+
+}
+
+</style>
+
+</head>
+<body>
+
+<!-- ================= HEADER ================= -->
+
+<header>
+
+<nav>
+
+<div class="logo">LOGO</div>
+
+<ul>
+<li><a href="#">Home</a></li>
+<li><a href="#">About</a></li>
+<li><a href="#">Services</a></li>
+<li><a href="#">Contact</a></li>
+</ul>
+
+<a href="#login" class="login-btn">Login</a>
+
+</nav>
+
+</header>
+
+<!-- ================= HERO ================= -->
+
+<section class="hero">
+
+<div class="hero-text">
+
+<h1>Build Your Dream Website</h1>
+
+<p>
+Create by fazeel khan
+</p>
+
+<button>Get Started</button>
+
+</div>
+
+<div class="hero-image">
+
+<img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=800" alt="Hero Image">
+
+</div>
+
+</section>
+
+<!-- ================= LOGIN ================= -->
+
+<section class="login-section" id="login">
+
+<div class="login-box">
+
+<div class="logo-box">
+LOGO
+</div>
+
+<input type="email" placeholder="Email">
+
+<input type="password" placeholder="Password">
+
+<button>Login</button>
+
+<a href="#">Forgot Password?</a>
+
+</div>
+
+</section>
+
+<!-- ================= ABOUT ================= -->
+
+<section class="about">
+
+<h2>About Us</h2>
+
+<p>
+
+We build responsive websites that work perfectly on desktop, tablet, and mobile devices.
+Our goal is to provide modern web solutions with clean design and user-friendly interfaces.
+
+</p>
+
+</section>
+
+<!-- ================= SERVICES ================= -->
+
+<section class="services">
+
+<h2>Our Services</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Web Design</h3>
+<p>Modern and responsive website designs with clean layouts.</p>
+</div>
+
+<div class="card">
+<h3>Development</h3>
+<p>Fast, secure and scalable websites using HTML, CSS and JavaScript.</p>
+</div>
+
+<div class="card">
+<h3>Support</h3>
+<p>24/7 customer support and maintenance services.</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+<p>© 2026 All Rights Reserved | Landing Page Project</p>
+
+</footer>
+
+</body>
+</html>
